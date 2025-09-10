@@ -1,0 +1,121 @@
+/* Variables de color */
+:root {
+  --primary-color: #283475;
+  --accent-color: #ffac66;
+  --white: #fff;
+  --shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.video-main {
+  width: 70%;
+  border-radius: 30px;
+  display: block;
+  margin: 0 auto;
+}
+
+.img-card,
+.img-training {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.text-accent {
+  color: var(--accent-color);
+}
+
+.section-title {
+  text-align: center;
+  margin: 3rem auto;
+  max-width: 1100px;
+  font-size: 2.2rem;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(90deg, var(--primary-color), #3a4a9e);
+  color: var(--white);
+  padding: 1rem 0;
+}
+
+#help-btn {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  background: var(--primary-color);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  color: var(--white);
+}
+
+#chat-box {
+  display: none;
+  position: fixed;
+  bottom: 70px;
+  right: 15px;
+  background: var(--white);
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: var(--shadow-lg);
+  width: 250px;
+}
+
+button,
+.btn {
+  padding: 10px 19px;
+  font-size: 1.25rem;
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#chat-box textarea {
+  width: 100%;
+  height: 60px;
+  resize: vertical;
+}
+
+#chat-box button {
+  margin-top: 5px;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .video-main {
+    width: 100%;
+  }
+  .img-card,
+  .img-training {
+    width: 100px;
+    height: 100px;
+  }
+  .section-title {
+    font-size: 1.3rem;
+    padding: 0.5rem 0;
+  }
+}
